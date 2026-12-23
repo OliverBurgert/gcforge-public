@@ -1,0 +1,1767 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:20+0100\n"
+"PO-Revision-Date: 2026-05-19 16:20+0200\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\static\js\al-founds-map.js:78
+#, javascript-format
+msgid "Map error: %s"
+msgstr ""
+
+#: .\static\js\al-founds-map.js:199 .\static\js\al-founds-map.js:208
+msgid "Select all"
+msgstr ""
+
+#: .\static\js\al-founds-map.js:199 .\static\js\al-founds-map.js:208
+msgid "Deselect all"
+msgstr ""
+
+#: .\static\js\al-founds-map.js:214
+#, javascript-format
+msgid "%s selected"
+msgstr ""
+
+#: .\static\js\al-founds-map.js:214
+msgid "None selected"
+msgstr ""
+
+#: .\static\js\bulk-logging.js:75 .\static\js\bulk-logging.js:79
+msgid "Submit failed."
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:208
+msgid "Corrected coordinates"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:242
+#, javascript-format
+msgid "Stage %s"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:464
+msgid "Add waypoint here"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:474
+msgid "Update country/state/county from here"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:478
+msgid "Update elevation from here"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:502 .\static\js\cache-detail-map.js:506
+msgid "Update failed."
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:648
+msgid "segment %(segment)s · perimeter %(total)s"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:649
+msgid "segment %(segment)s · length %(total)s"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:870 .\static\js\cache-detail-map.js:876
+#, javascript-format
+msgid "radius %s"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:1058 .\static\js\map-context-menu.js:141
+#: .\static\js\map-context-menu.js:187 .\static\js\map-context-menu.js:277
+msgid "Street View"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:1063 .\static\js\map-context-menu.js:133
+#: .\static\js\map-context-menu.js:165 .\static\js\map-context-menu.js:265
+msgid "Range circle…"
+msgstr ""
+
+#: .\static\js\cache-detail-map.js:1117 .\static\js\map-context-menu.js:430
+msgid "Radius in km:"
+msgstr ""
+
+#: .\static\js\cache-detail.js:20
+msgid "less"
+msgstr ""
+
+#: .\static\js\cache-detail.js:20
+msgid "more"
+msgstr ""
+
+#: .\static\js\cache-detail.js:64
+msgid "encode"
+msgstr ""
+
+#: .\static\js\cache-detail.js:64
+msgid "decode"
+msgstr ""
+
+#: .\static\js\cache-detail.js:267
+msgid "Edit waypoint"
+msgstr ""
+
+#: .\static\js\cache-detail.js:267
+msgid "Add waypoint"
+msgstr ""
+
+#: .\static\js\cache-detail.js:313 .\static\js\cache-detail.js:402
+msgid "Enter bearing and distance above."
+msgstr ""
+
+#: .\static\js\cache-detail.js:417
+msgid "Invalid basis coordinates."
+msgstr ""
+
+#: .\static\js\cache-detail.js:424
+msgid "Result: %(lat)s, %(lon)s"
+msgstr ""
+
+#: .\static\js\cache-list.js:490
+msgid "Delete this saved filter?"
+msgstr ""
+
+#: .\static\js\cache-list.js:530
+msgid "— select —"
+msgstr ""
+
+#: .\static\js\cache-list.js:553
+msgid "Tree JSON is empty."
+msgstr ""
+
+#: .\static\js\cache-list.js:559
+msgid "Invalid JSON: "
+msgstr ""
+
+#: .\static\js\cache-list.js:591 .\static\js\cache-list.js:994
+msgid "Apply failed (status "
+msgstr ""
+
+#: .\static\js\cache-list.js:594 .\static\js\cache-list.js:997
+msgid "Network error: "
+msgstr ""
+
+#: .\static\js\cache-list.js:602 .\static\js\cache-list.js:1005
+#: .\static\js\cache-list.js:1537
+msgid "Enter a name in the \"Save as…\" field."
+msgstr ""
+
+#: .\static\js\cache-list.js:625 .\static\js\cache-list.js:1018
+#: .\static\js\cache-list.js:1553
+msgid "Save failed: "
+msgstr ""
+
+#: .\static\js\cache-list.js:643 .\static\js\cache-list.js:1029
+#: .\static\js\cache-list.js:1555
+msgid "Saved as "
+msgstr ""
+
+#: .\static\js\cache-list.js:982 .\static\js\cache-list.js:1010
+msgid "No conditions were set."
+msgstr ""
+
+#: .\static\js\cache-list.js:1060
+msgid "Select a saved filter first."
+msgstr ""
+
+#: .\static\js\cache-list.js:1067
+msgid "No conditions to add."
+msgstr ""
+
+#: .\static\js\cache-list.js:1081
+msgid "Built-in filters cannot be deleted."
+msgstr ""
+
+#: .\static\js\cache-list.js:1084
+#, javascript-format
+msgid "Delete saved filter \"%s\"?"
+msgstr ""
+
+#: .\static\js\cache-list.js:1091 .\static\js\cache-list.js:1592
+#: .\static\js\map-route.js:267
+msgid "Delete failed."
+msgstr ""
+
+#: .\static\js\cache-list.js:1095
+#, javascript-format
+msgid "\"%s\" deleted."
+msgstr ""
+
+#: .\static\js\cache-list.js:1538
+msgid "SQL textarea is empty."
+msgstr ""
+
+#: .\static\js\cache-list.js:1562 .\static\js\cache-list.js:1566
+msgid "Named"
+msgstr ""
+
+#: .\static\js\cache-list.js:1576
+msgid "Recent"
+msgstr ""
+
+#: .\static\js\cache-list.js:1586
+msgid "Delete this saved WHERE clause?"
+msgstr ""
+
+#: .\static\js\cache-list.js:1599
+msgid "Deleted."
+msgstr ""
+
+#: .\static\js\cache-list.js:1618
+msgid "Geolocation is not supported by this browser."
+msgstr ""
+
+#: .\static\js\cache-list.js:1649
+msgid "Current Location"
+msgstr ""
+
+#: .\static\js\cache-list.js:1658 .\static\js\map-context-menu.js:670
+#, javascript-format
+msgid "Failed to save location: %s"
+msgstr ""
+
+#: .\static\js\cache-list.js:1658 .\static\js\trackable-list.js:108
+#: .\static\js\trackable-list.js:520 .\static\js\trackable-list.js:551
+#: .\static\js\trackable-list.js:637
+msgid "unknown error"
+msgstr ""
+
+#: .\static\js\cache-list.js:1663
+msgid "Failed to save location."
+msgstr ""
+
+#: .\static\js\cache-list.js:1669
+msgid "Location unavailable."
+msgstr ""
+
+#: .\static\js\cache-list.js:1670
+msgid "Location permission denied."
+msgstr ""
+
+#: .\static\js\cache-list.js:1671
+msgid "Location request timed out."
+msgstr ""
+
+#: .\static\js\cache-list.js:1748
+msgid "Send failed"
+msgstr ""
+
+#: .\static\js\cache-list.js:1752
+msgid "✓ Sent %(count)s to %(model)s"
+msgstr ""
+
+#: .\static\js\cache-list.js:1755
+#, javascript-format
+msgid "Send to GPS: %s"
+msgstr ""
+
+#: .\static\js\cache-list.js:1764
+msgid "Detecting…"
+msgstr ""
+
+#: .\static\js\cache-list.js:1768
+msgid "No device found"
+msgstr ""
+
+#: .\static\js\cache-list.js:1769
+msgid ""
+"No Garmin device detected. Plug it in and ensure it is in mass-storage mode, "
+"or use \"Browse for device folder…\"."
+msgstr ""
+
+#: .\static\js\cache-list.js:1781
+msgid "Multiple Garmin devices detected. Type the number to send to:"
+msgstr ""
+
+#: .\static\js\cache-list.js:1785
+msgid "Cancelled"
+msgstr ""
+
+#: .\static\js\cache-list.js:1790
+msgid "Invalid choice."
+msgstr ""
+
+#: .\static\js\cache-list.js:1795
+#, javascript-format
+msgid "Detection failed: %s"
+msgstr ""
+
+#: .\static\js\cache-list.js:1809
+msgid "Select GPS device root folder"
+msgstr ""
+
+#: .\static\js\cache-list.js:1810
+msgid "Send to this folder"
+msgstr ""
+
+#: .\static\js\cache-list.js:1967
+msgid "Full update will refresh"
+msgstr ""
+
+#: .\static\js\cache-list.js:1967
+msgid "cache(s)."
+msgstr ""
+
+#: .\static\js\cache-list.js:1968
+msgid "Estimated API usage: ~"
+msgstr ""
+
+#: .\static\js\cache-list.js:1968
+msgid "calls (~2 per GC cache: data batch + per-cache logs)"
+msgstr ""
+
+#: .\static\js\cache-list.js:1969
+msgid "Estimated time: ~"
+msgstr ""
+
+#: .\static\js\cache-list.js:1969
+msgid "minute(s)"
+msgstr ""
+
+#: .\static\js\cache-list.js:1970
+msgid "This may consume significant GC API quota. Proceed?"
+msgstr ""
+
+#: .\static\js\cache-location-edit.js:39
+msgid "none"
+msgstr ""
+
+#: .\static\js\cache-location-edit.js:68
+msgid "current"
+msgstr ""
+
+#: .\static\js\cache-location-edit.js:97
+msgid "Region boundaries for this country are not downloaded."
+msgstr ""
+
+#: .\static\js\cache-location-edit.js:119
+msgid "County boundaries for this country/state are not downloaded."
+msgstr ""
+
+#: .\static\js\cache-map.js:151 .\static\js\cache-map.js:172
+#, javascript-format
+msgid "Z %s"
+msgstr ""
+
+#: .\static\js\cache-map.js:343
+msgid "Loading the caches took longer than 30 seconds and was stopped."
+msgstr ""
+
+#: .\static\js\cache-map.js:344
+#, javascript-format
+msgid "Loading the caches failed: %s"
+msgstr ""
+
+#: .\static\js\cache-map.js:676
+msgid "Active"
+msgstr ""
+
+#: .\static\js\cache-map.js:677
+msgid "Disabled"
+msgstr ""
+
+#: .\static\js\cache-map.js:678
+msgid "Archived"
+msgstr ""
+
+#: .\static\js\cache-map.js:679
+msgid "Unpublished"
+msgstr ""
+
+#: .\static\js\cache-map.js:680
+msgid "Locked"
+msgstr ""
+
+#: .\static\js\cache-map.js:701
+msgid "Found"
+msgstr ""
+
+#: .\static\js\cache-map.js:704
+msgid "Mine"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:32
+msgid "Europe"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:32
+msgid "North America"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:33
+msgid "Asia"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:33
+msgid "South America"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:34
+msgid "Africa"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:34
+msgid "Oceania"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:166
+#, javascript-format
+msgid "%s finds"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:248
+#, javascript-format
+msgid "Found in %s country:"
+msgid_plural "Found in %s countries:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\dashboard-maps.js:261 .\static\js\dashboard-maps.js:397
+msgid "Show found caches (right-click for found/unfound/all)"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:322
+msgid "World — countries"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:341
+msgid "No continent has finds yet."
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:379
+#, javascript-format
+msgid "Found in %s region:"
+msgid_plural "Found in %s regions:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\dashboard-maps.js:465
+msgid "Show found"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:466 .\static\js\dashboard-maps.js:468
+msgid "Show unfound"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:467
+msgid "Show all"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:538
+#, javascript-format
+msgid "%s find in unmapped regions"
+msgid_plural "%s finds in unmapped regions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\dashboard-maps.js:539
+#, javascript-format
+msgid "%s find in unmapped counties"
+msgid_plural "%s finds in unmapped counties"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\dashboard-maps.js:549 .\static\js\map-route.js:664
+msgid "Code"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:550 .\static\js\map-route.js:613
+#: .\static\js\map-route.js:664
+msgid "Name"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:551
+msgid "Country"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:552
+msgid "State"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:553
+msgid "County"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:582
+msgid "Select as filter"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:664
+msgid "No counties have finds yet."
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:675 .\static\js\dashboard-maps.js:677
+msgid "Unmapped"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:726
+msgid "Regions"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:726
+msgid "Counties"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:733
+msgid "Boundary not downloaded."
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:734
+msgid "Settings → Dashboard"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:740
+msgid "Loading…"
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:758
+#, javascript-format
+msgid "Could not load region data for %s."
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:802
+msgid "Could not load boundary data."
+msgstr ""
+
+#: .\static\js\dashboard-maps.js:852
+msgid "Map library failed to load."
+msgstr ""
+
+#: .\static\js\export-gpx.js:24
+#, javascript-format
+msgid "Last used: %s"
+msgstr ""
+
+#: .\static\js\export-gpx.js:38
+msgid "Preparing GPX download…"
+msgstr ""
+
+#: .\static\js\export-gpx.js:46
+msgid "Exporting GPX…"
+msgstr ""
+
+#: .\static\js\export-gpx.js:48
+msgid "Export failed"
+msgstr ""
+
+#: .\static\js\export-gpx.js:53
+msgid "GPX export: %(caches)s caches, %(wps)s WPs → %(dest)s"
+msgstr ""
+
+#: .\static\js\export-gpx.js:73
+msgid "Select export folder"
+msgstr ""
+
+#: .\static\js\export-gpx.js:74
+msgid "Select current folder"
+msgstr ""
+
+#: .\static\js\file-browser.js:25
+msgid "Select file(s) or folder"
+msgstr ""
+
+#: .\static\js\file-browser.js:25
+msgid "Select file"
+msgstr ""
+
+#: .\static\js\file-browser.js:66
+msgid "Request failed"
+msgstr ""
+
+#: .\static\js\file-browser.js:166
+#, javascript-format
+msgid "%s file selected"
+msgid_plural "%s files selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\file-browser.js:178
+msgid "Empty directory"
+msgstr ""
+
+#: .\static\js\file-browser.js:188
+msgid "Select this folder"
+msgstr ""
+
+#: .\static\js\gpx-detect.js:37
+msgid "Opencaching"
+msgstr ""
+
+#: .\static\js\gpx-detect.js:43
+msgid "Opencaching files include waypoints inline — no companion file needed."
+msgstr ""
+
+#: .\static\js\gpx-detect.js:45
+msgid "geocaching.com"
+msgstr ""
+
+#: .\static\js\gpx-detect.js:66
+msgid ""
+"When importing a <code>.gpx</code> file, the companion <code>-wpts.gpx</"
+"code> file in the same folder is detected and imported automatically. For "
+"<code>.zip</code> archives, waypoints inside the archive are always included."
+msgstr ""
+
+#: .\static\js\import-fieldnotes.js:29
+#, javascript-format
+msgid "Fetching caches… (%s task(s) running)"
+msgstr ""
+
+#: .\static\js\import-fieldnotes.js:29
+msgid "Fetch complete."
+msgstr ""
+
+#: .\static\js\import-fieldnotes.js:33
+msgid "Caches fetched successfully — importing…"
+msgstr ""
+
+#: .\static\js\import-fieldnotes.js:66
+msgid "No tasks started — check platform accounts in Settings."
+msgstr ""
+
+#: .\static\js\import-fieldnotes.js:73
+#, javascript-format
+msgid "Fetch failed: %s"
+msgstr ""
+
+#: .\static\js\log-compose-toolbar.js:165
+msgid "Link URL:"
+msgstr ""
+
+#: .\static\js\log-image-dialog.js:48
+msgid "(already attached; choose new file to replace)"
+msgstr ""
+
+#: .\static\js\log-image-dialog.js:89
+msgid "Please select a file."
+msgstr ""
+
+#: .\static\js\log-image-dialog.js:131
+msgid "Edit"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:56
+msgid "enter a code"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:60
+msgid "checking…"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:70
+msgid "invalid"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:93
+msgid "Currently held by"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:94
+msgid "Send message"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:95
+msgid "Profile"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:100
+msgid "Currently listed in cache"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:104
+msgid "No current holder or cache reported."
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:124
+msgid "failed"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:131
+msgid "No trackables in your inventory."
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:153
+msgid "Drop here"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:160
+msgid "Visit here"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:160
+msgid "(auto)"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:166 .\static\js\log-tb-sections.js:198
+msgid "Optional log text"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:189 .\static\js\log-tb-sections.js:208
+msgid "Tracking code"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:192 .\static\js\log-tb-sections.js:211
+msgid "Verify"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:219
+msgid "Also drop & retrieve here"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:220
+msgid "(records this cache in the TB history)"
+msgstr ""
+
+#: .\static\js\log-tb-sections.js:224
+msgid "Optional log text (used for all three logs in the chain)"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:118
+msgid "Preview API caches"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:123
+msgid "Delete shape"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:137 .\static\js\map-context-menu.js:177
+#: .\static\js\map-context-menu.js:240
+msgid "Set as center point"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:145 .\static\js\map-context-menu.js:191
+#: .\static\js\map-context-menu.js:281
+msgid "Zoom in"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:149 .\static\js\map-context-menu.js:195
+#: .\static\js\map-context-menu.js:285
+msgid "Zoom out"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:169 .\static\js\map-context-menu.js:269
+#: .\static\js\map-context-menu.js:596 .\static\js\map-context-menu.js:631
+msgid "Nearest cache"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:173 .\static\js\map-context-menu.js:273
+msgid "Search nearby"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:182 .\static\js\map-context-menu.js:245
+msgid "Add to route"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:218
+msgid "Open detail"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:228
+msgid "Open on geocaching.com"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:234
+#, javascript-format
+msgid "Open on %s"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:252
+msgid "Hide on map (this session)"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:255
+msgid "Hide on map (always)"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:370
+msgid "Copy coordinates"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:435
+#, javascript-format
+msgid "Invalid radius: \"%s\". Use a number like 2 or 0.5."
+msgstr ""
+
+#: .\static\js\map-context-menu.js:529
+msgid "Remove this circle"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:537
+msgid "Remove all"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:551
+msgid "No results"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:555
+msgid "Nearby"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:562
+msgid "Reverse geocode failed"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:571
+msgid "Not enough caches loaded to find nearest."
+msgstr ""
+
+#: .\static\js\map-context-menu.js:589
+msgid "No other caches found."
+msgstr ""
+
+#: .\static\js\map-context-menu.js:607
+msgid "No caches loaded."
+msgstr ""
+
+#: .\static\js\map-context-menu.js:624
+msgid "No caches found."
+msgstr ""
+
+#: .\static\js\map-context-menu.js:650
+msgid "CSRF token not found."
+msgstr ""
+
+#: .\static\js\map-context-menu.js:674
+msgid "Failed to save location"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:679
+#, javascript-format
+msgid "From cache %s"
+msgstr ""
+
+#: .\static\js\map-context-menu.js:696 .\static\js\map-context-menu.js:700
+msgid "Mapped location"
+msgstr ""
+
+#: .\static\js\map-draw.js:659
+msgid "ALC fetch area"
+msgstr ""
+
+#: .\static\js\map-draw.js:878
+#, javascript-format
+msgid "%s cache selected"
+msgid_plural "%s caches selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\map-draw.js:1235
+msgid "Draw shapes on the map first."
+msgstr ""
+
+#: .\static\js\map-draw.js:1238
+msgid "Save area filter as:"
+msgstr ""
+
+#: .\static\js\map-draw.js:1260 .\static\js\map-draw.js:1511
+#: .\static\js\settings.js:111 .\static\js\settings.js:115
+#, javascript-format
+msgid "Error: %s"
+msgstr ""
+
+#: .\static\js\map-draw.js:1263 .\static\js\map-route.js:204
+#, javascript-format
+msgid "Save failed: %s"
+msgstr ""
+
+#: .\static\js\map-draw.js:1282
+msgid "No saved areas"
+msgstr ""
+
+#: .\static\js\map-draw.js:1293
+#, javascript-format
+msgid "Load %s"
+msgstr ""
+
+#: .\static\js\map-draw.js:1299
+msgid "Delete"
+msgstr ""
+
+#: .\static\js\map-draw.js:1323
+#, javascript-format
+msgid "Delete saved area \"%s\"?"
+msgstr ""
+
+#: .\static\js\map-draw.js:1331
+#, javascript-format
+msgid "Delete failed: %s"
+msgstr ""
+
+#: .\static\js\map-draw.js:1495
+msgid "%(segments)s segment, %(points)s points, ~%(km)s km"
+msgid_plural "%(segments)s segments, %(points)s points, ~%(km)s km"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\map-draw.js:1505
+msgid "Large track — rendering may be slow"
+msgstr ""
+
+#: .\static\js\map-draw.js:1523
+msgid "Invalid GPX file"
+msgstr ""
+
+#: .\static\js\map-draw.js:1554
+msgid "No track data found in GPX"
+msgstr ""
+
+#: .\static\js\map-fetch.js:145
+#, javascript-format
+msgid "%s region drawn"
+msgid_plural "%s regions drawn"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\map-fetch.js:152
+#, javascript-format
+msgid "corridor: %s API search"
+msgid_plural "corridor: %s API searches"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\map-fetch.js:155
+msgid "results are filtered to the exact shape"
+msgstr ""
+
+#: .\static\js\map-fetch.js:217
+msgid "Failed to load providers"
+msgstr ""
+
+#: .\static\js\map-fetch.js:223 .\static\js\pq-management.js:180
+msgid "Loading..."
+msgstr ""
+
+#: .\static\js\map-fetch.js:235
+msgid ""
+"%(platform)s: %(lightRem)s / %(lightLim)s light, %(fullRem)s / %(fullLim)s "
+"full"
+msgstr ""
+
+#: .\static\js\map-fetch.js:248
+msgid "Failed to load quota"
+msgstr ""
+
+#: .\static\js\map-fetch.js:331
+msgid "Select at least one provider"
+msgstr ""
+
+#: .\static\js\map-fetch.js:350 .\static\js\map-fetch.js:374
+msgid "No previewable regions"
+msgstr ""
+
+#: .\static\js\map-fetch.js:359
+msgid "Enter at least one search criterion"
+msgstr ""
+
+#: .\static\js\map-fetch.js:368
+msgid "Draw at least one region first"
+msgstr ""
+
+#: .\static\js\map-fetch.js:384 .\static\js\map-fetch.js:627
+msgid "Submitting..."
+msgstr ""
+
+#: .\static\js\map-fetch.js:397
+#, javascript-format
+msgid "Preview failed: %s"
+msgstr ""
+
+#: .\static\js\map-fetch.js:406 .\static\js\map-fetch.js:484
+msgid "Preview request failed"
+msgstr ""
+
+#: .\static\js\map-fetch.js:444
+msgid "The task is no longer running."
+msgstr ""
+
+#: .\static\js\map-fetch.js:470
+msgid "No preview tasks created"
+msgstr ""
+
+#: .\static\js\map-fetch.js:496
+#, javascript-format
+msgid "Failed to fetch results for task %s"
+msgstr ""
+
+#: .\static\js\map-fetch.js:518
+msgid "Preview cancelled — no caches were fetched yet"
+msgstr ""
+
+#: .\static\js\map-fetch.js:520
+msgid "No caches matched your criteria"
+msgstr ""
+
+#: .\static\js\map-fetch.js:521
+msgid "No caches found in the selected area"
+msgstr ""
+
+#: .\static\js\map-fetch.js:523
+#, javascript-format
+msgid " — fetch error: %s"
+msgstr ""
+
+#: .\static\js\map-fetch.js:553
+#, javascript-format
+msgid "%s cache found"
+msgid_plural "%s caches found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\map-fetch.js:563
+msgid ""
+"Preview cancelled — %(total)s caches fetched so far (%(newCount)s new, %"
+"(existCount)s already synced)"
+msgstr ""
+
+#: .\static\js\map-fetch.js:564
+msgid ""
+"Preview: %(total)s caches (%(newCount)s new, %(existCount)s already synced)"
+msgstr ""
+
+#: .\static\js\map-fetch.js:568
+#, javascript-format
+msgid " — %s batch error"
+msgid_plural " — %s batch errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\static\js\map-fetch.js:581
+msgid "Run a preview first"
+msgstr ""
+
+#: .\static\js\map-fetch.js:600
+msgid "<strong>%(count)s</strong> caches from %(platform)s"
+msgstr ""
+
+#: .\static\js\map-fetch.js:603
+msgid "ready to sync."
+msgstr ""
+
+#: .\static\js\map-fetch.js:644 .\static\js\map-fetch.js:689
+#, javascript-format
+msgid "Sync failed: %s"
+msgstr ""
+
+#: .\static\js\map-fetch.js:652
+msgid "Sync request failed"
+msgstr ""
+
+#: .\static\js\map-fetch.js:660
+msgid "No sync tasks created"
+msgstr ""
+
+#: .\static\js\map-fetch.js:685
+#, javascript-format
+msgid "%s new"
+msgstr ""
+
+#: .\static\js\map-fetch.js:686
+#, javascript-format
+msgid "%s updated"
+msgstr ""
+
+#: .\static\js\map-fetch.js:687
+#, javascript-format
+msgid "%s failed"
+msgstr ""
+
+#: .\static\js\map-fetch.js:688
+#, javascript-format
+msgid "Synced: %s"
+msgstr ""
+
+#: .\static\js\map-fetch.js:688
+msgid "0 caches"
+msgstr ""
+
+#: .\static\js\map-fetch.js:843
+msgid "Already synced"
+msgstr ""
+
+#: .\static\js\map-fetch.js:844
+msgid "New"
+msgstr ""
+
+#: .\static\js\map-fetch.js:849
+msgid "Type:"
+msgstr ""
+
+#: .\static\js\map-fetch.js:849
+msgid "Size:"
+msgstr ""
+
+#: .\static\js\map-fetch.js:850
+msgid "D/T:"
+msgstr ""
+
+#: .\static\js\map-fetch.js:851
+msgid "Status:"
+msgstr ""
+
+#: .\static\js\map-fetch.js:955
+msgid "Draw at least one ALC circle first"
+msgstr ""
+
+#: .\static\js\map-fetch.js:959
+msgid "Fetch ALCs in area"
+msgstr ""
+
+#: .\static\js\map-fetch.js:959
+msgid "Fetch"
+msgstr ""
+
+#: .\static\js\map-fetch.js:966
+msgid "Draw at least one area shape first"
+msgstr ""
+
+#: .\static\js\map-fetch.js:992
+msgid "Refresh ALCs in area"
+msgstr ""
+
+#: .\static\js\map-fetch.js:992 .\static\js\trackable-detail.js:28
+#: .\static\js\trackable-detail.js:41
+msgid "Refresh"
+msgstr ""
+
+#: .\static\js\map-fetch.js:1066
+#, javascript-format
+msgid "ALC fetch failed: %s"
+msgstr ""
+
+#: .\static\js\map-fetch.js:1068
+msgid "ALC fetch started — track progress in the task indicator"
+msgstr ""
+
+#: .\static\js\map-fetch.js:1071
+msgid "ALC fetch request failed"
+msgstr ""
+
+#: .\static\js\map-fetch.js:1088
+#, javascript-format
+msgid "ALC refresh failed: %s"
+msgstr ""
+
+#: .\static\js\map-fetch.js:1090
+msgid "ALC refresh started — track progress in the task indicator"
+msgstr ""
+
+#: .\static\js\map-fetch.js:1093
+msgid "ALC refresh request failed"
+msgstr ""
+
+#: .\static\js\map-layers.js:473
+msgid "enabled"
+msgstr ""
+
+#: .\static\js\map-layers.js:474
+msgid "disabled"
+msgstr ""
+
+#: .\static\js\map-layers.js:665
+msgid "Parking"
+msgstr ""
+
+#: .\static\js\map-layers.js:665
+msgid "Stage"
+msgstr ""
+
+#: .\static\js\map-layers.js:665
+msgid "Final"
+msgstr ""
+
+#: .\static\js\map-layers.js:666
+msgid "Question"
+msgstr ""
+
+#: .\static\js\map-layers.js:666
+msgid "Trailhead"
+msgstr ""
+
+#: .\static\js\map-layers.js:666
+msgid "Reference"
+msgstr ""
+
+#: .\static\js\map-layers.js:667
+msgid "Other"
+msgstr ""
+
+#: .\static\js\map-route.js:183
+msgid "Add at least one waypoint first."
+msgstr ""
+
+#: .\static\js\map-route.js:186
+msgid "Save route as:"
+msgstr ""
+
+#: .\static\js\map-route.js:210
+msgid "Save failed."
+msgstr ""
+
+#: .\static\js\map-route.js:252
+msgid "Select a saved route to delete."
+msgstr ""
+
+#: .\static\js\map-route.js:257
+#, javascript-format
+msgid "Delete saved route \"%s\"?"
+msgstr ""
+
+#: .\static\js\map-route.js:290
+msgid "Move up"
+msgstr ""
+
+#: .\static\js\map-route.js:291
+msgid "Move down"
+msgstr ""
+
+#: .\static\js\map-route.js:292
+msgid "Remove"
+msgstr ""
+
+#: .\static\js\map-route.js:399 .\static\js\map-route.js:461
+msgid "Add at least two waypoints first."
+msgstr ""
+
+#: .\static\js\map-route.js:403
+msgid "Routing…"
+msgstr ""
+
+#: .\static\js\map-route.js:418
+#, javascript-format
+msgid "Routing failed: %s"
+msgstr ""
+
+#: .\static\js\map-route.js:434
+msgid "Routing failed."
+msgstr ""
+
+#: .\static\js\map-route.js:443
+#, javascript-format
+msgid "%s km"
+msgstr ""
+
+#: .\static\js\map-route.js:452
+#, javascript-format
+msgid "↑ %s m"
+msgstr ""
+
+#: .\static\js\map-route.js:577
+msgid "Compute the route first."
+msgstr ""
+
+#: .\static\js\map-route.js:605
+msgid "%(stops)s stops · %(dist)s total"
+msgstr ""
+
+#: .\static\js\map-route.js:614
+msgid "From start"
+msgstr ""
+
+#: .\static\js\map-route.js:615
+msgid "Off-route"
+msgstr ""
+
+#: .\static\js\map-route.js:664
+msgid "Type"
+msgstr ""
+
+#: .\static\js\map-route.js:665
+msgid "From start (km)"
+msgstr ""
+
+#: .\static\js\map-route.js:665
+msgid "Off-route (m)"
+msgstr ""
+
+#: .\static\js\map-route.js:670
+msgid "Waypoint"
+msgstr ""
+
+#: .\static\js\map-route.js:670
+msgid "Cache"
+msgstr ""
+
+#: .\static\js\map-route.js:706
+msgid "Itinerary copied to clipboard."
+msgstr ""
+
+#: .\static\js\map-search.js:28
+msgid ""
+"Coordinates not recognized. Try: N 48° 18.189' E 8° 58.876' or 48.30315, "
+"8.98127"
+msgstr ""
+
+#: .\static\js\offline-map.js:257
+msgid "− Cancel"
+msgstr ""
+
+#: .\static\js\offline-map.js:260
+msgid "+ Add Area"
+msgstr ""
+
+#: .\static\js\offline-map.js:272
+msgid "Draw area"
+msgstr ""
+
+#: .\static\js\offline-map.js:286
+msgid "Drawing… (click & drag)"
+msgstr ""
+
+#: .\static\js\offline-map.js:343
+msgid "Redraw"
+msgstr ""
+
+#: .\static\js\offline-map.js:392
+#, javascript-format
+msgid "Warning: zoom >%s can produce millions of tiles."
+msgstr ""
+
+#: .\static\js\offline-map.js:399
+msgid "%(tiles)s tiles ≈ %(mb)s MB"
+msgstr ""
+
+#: .\static\js\plugin-report.js:38
+msgid "Copied"
+msgstr ""
+
+#: .\static\js\plugin-report.js:38
+msgid "Copy failed"
+msgstr ""
+
+#: .\static\js\plugin-report.js:106
+msgid "Running in the background…"
+msgstr ""
+
+#: .\static\js\plugin-report.js:113
+msgid "Cancelling…"
+msgstr ""
+
+#: .\static\js\plugin-report.js:113
+msgid "Done."
+msgstr ""
+
+#: .\static\js\plugin-report.js:120
+msgid "Failed: "
+msgstr ""
+
+#: .\static\js\pq-management.js:24
+msgid "selected"
+msgstr ""
+
+#: .\static\js\pq-management.js:25
+msgid "Select at least one pocket query first."
+msgstr ""
+
+#: .\static\js\pq-management.js:26
+msgid ""
+"Permanently delete the selected pocket queries on geocaching.com? This "
+"cannot be undone."
+msgstr ""
+
+#: .\static\js\pq-management.js:181
+msgid "Request failed:"
+msgstr ""
+
+#: .\static\js\pq-management.js:182
+msgid "Combined local candidate caches:"
+msgstr ""
+
+#: .\static\js\pq-management.js:183
+msgid "{n} cache(s) excluded — no hidden date"
+msgstr ""
+
+#: .\static\js\pq-management.js:184
+msgid "Selected PQs do not share identical search criteria:"
+msgstr ""
+
+#: .\static\js\pq-management.js:185
+msgid "Some criteria cannot be fully verified locally:"
+msgstr ""
+
+#: .\static\js\pq-management.js:186
+msgid ""
+"This split needs more date ranges than PQs selected — create additional "
+"PQ(s) for:"
+msgstr ""
+
+#: .\static\js\pq-management.js:187
+msgid "These selected PQs are no longer needed for this split:"
+msgstr ""
+
+#: .\static\js\pq-management.js:188
+msgid "Pocket Query"
+msgstr ""
+
+#: .\static\js\pq-management.js:189
+msgid "Hidden date from"
+msgstr ""
+
+#: .\static\js\pq-management.js:190
+msgid "Hidden date to"
+msgstr ""
+
+#: .\static\js\pq-management.js:191
+msgid "Caches"
+msgstr ""
+
+#: .\static\js\pq-management.js:192
+msgid "(no lower bound)"
+msgstr ""
+
+#: .\static\js\pq-management.js:193
+msgid "(no upper bound)"
+msgstr ""
+
+#: .\static\js\pq-management.js:194
+msgid "No candidate caches found."
+msgstr ""
+
+#: .\static\js\pq-management.js:195
+msgid ""
+"Write these {n} date range(s) into their PQs on geocaching.com now? This "
+"changes your live account and cannot be undone automatically."
+msgstr ""
+
+#: .\static\js\pq-management.js:196
+msgid "PQs will also be renamed to: {names}"
+msgstr ""
+
+#: .\static\js\pq-management.js:197
+msgid "Applying…"
+msgstr ""
+
+#: .\static\js\pq-management.js:198
+msgid "Applied"
+msgstr ""
+
+#: .\static\js\pq-management.js:199
+msgid "Failed"
+msgstr ""
+
+#: .\static\js\settings-map.js:107
+msgid "Click on the map to set the position of the new location."
+msgstr ""
+
+#: .\static\js\settings-map.js:185
+msgid "Fine-tuning: drag the marker or click on the map to move it."
+msgstr ""
+
+#: .\static\js\settings-map.js:236
+msgid "New location"
+msgstr ""
+
+#: .\static\js\settings.js:98
+msgid "Looking up…"
+msgstr ""
+
+#: .\static\js\settings.js:109
+msgid "Found and saved."
+msgstr ""
+
+#: .\static\js\settings.js:111 .\static\js\trackable-list.js:550
+#: .\static\js\trackable-map-page.js:29
+msgid "unknown"
+msgstr ""
+
+#: .\static\js\tools-ftf-markers.js:64
+msgid "Done"
+msgstr ""
+
+#: .\static\js\trackable-detail-map.js:235
+msgid "Unknown"
+msgstr ""
+
+#: .\static\js\trackable-detail-map.js:236
+msgid "Current location"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:18
+msgid "Refreshing…"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:30
+msgid "Refreshed"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:31
+msgid "new log(s)"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:36
+msgid "Refresh failed"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:43 .\static\js\trackable-detail.js:88
+msgid "Network error:"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:72
+msgid "Done. Reloading…"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:76
+msgid "Action failed"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:80
+msgid "To fix:"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:81
+msgid "open the TB edit page"
+msgstr ""
+
+#: .\static\js\trackable-detail.js:81
+msgid "and enable \"Is Collectible\"."
+msgstr ""
+
+#: .\static\js\trackable-detail.js:102
+msgid "Saved."
+msgstr ""
+
+#: .\static\js\trackable-detail.js:106
+msgid "Save failed"
+msgstr ""
+
+#: .\static\js\trackable-list.js:23 .\static\js\trackable-list.js:64
+#: .\static\js\trackable-list.js:162 .\static\js\trackable-list.js:566
+msgid "Syncing…"
+msgstr ""
+
+#: .\static\js\trackable-list.js:24
+msgid "Fetching"
+msgstr ""
+
+#: .\static\js\trackable-list.js:24
+msgid "list…"
+msgstr ""
+
+#: .\static\js\trackable-list.js:34
+msgid "Nothing to sync for"
+msgstr ""
+
+#: .\static\js\trackable-list.js:35
+msgid "already up-to-date"
+msgstr ""
+
+#: .\static\js\trackable-list.js:38 .\static\js\trackable-list.js:54
+#: .\static\js\trackable-list.js:75 .\static\js\trackable-list.js:91
+#: .\static\js\trackable-list.js:174 .\static\js\trackable-list.js:578
+#: .\static\js\trackable-list.js:606
+msgid "Sync"
+msgstr ""
+
+#: .\static\js\trackable-list.js:47 .\static\js\trackable-list.js:169
+msgid "Sync done:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:47 .\static\js\trackable-list.js:169
+msgid "synced,"
+msgstr ""
+
+#: .\static\js\trackable-list.js:47 .\static\js\trackable-list.js:84
+#: .\static\js\trackable-list.js:169 .\static\js\trackable-list.js:315
+#: .\static\js\trackable-list.js:491 .\static\js\trackable-list.js:599
+msgid "failed."
+msgstr ""
+
+#: .\static\js\trackable-list.js:55 .\static\js\trackable-list.js:176
+msgid "Sync failed:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:65
+msgid "Finding owned TBs without tracking codes…"
+msgstr ""
+
+#: .\static\js\trackable-list.js:74
+msgid "No owned TBs are missing a tracking code."
+msgstr ""
+
+#: .\static\js\trackable-list.js:84
+msgid "Tracking code sync:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:84
+msgid "fetched,"
+msgstr ""
+
+#: .\static\js\trackable-list.js:92
+msgid "Tracking code sync failed:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:104
+msgid "Tracking codes:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:143
+msgid "Not a valid TB code:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:148
+msgid "Enter at least one TB code."
+msgstr ""
+
+#: .\static\js\trackable-list.js:188
+msgid "Discover"
+msgstr ""
+
+#: .\static\js\trackable-list.js:189
+msgid "Retrieve"
+msgstr ""
+
+#: .\static\js\trackable-list.js:190
+msgid "Just Fetch"
+msgstr ""
+
+#: .\static\js\trackable-list.js:191
+msgid "Show on geocaching.com"
+msgstr ""
+
+#: .\static\js\trackable-list.js:205
+msgid "by tracking code"
+msgstr ""
+
+#: .\static\js\trackable-list.js:210 .\static\js\trackable-list.js:232
+msgid "Verify codes…"
+msgstr ""
+
+#: .\static\js\trackable-list.js:211
+msgid "Open tabs"
+msgstr ""
+
+#: .\static\js\trackable-list.js:260
+msgid "Enter at least one tracking code."
+msgstr ""
+
+#: .\static\js\trackable-list.js:280
+msgid "This will open"
+msgstr ""
+
+#: .\static\js\trackable-list.js:280
+msgid "browser tabs, one per code. Continue?"
+msgstr ""
+
+#: .\static\js\trackable-list.js:315 .\static\js\trackable-list.js:491
+msgid "Done:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:315 .\static\js\trackable-list.js:491
+msgid "ok,"
+msgstr ""
+
+#: .\static\js\trackable-list.js:322 .\static\js\trackable-list.js:374
+#: .\static\js\trackable-list.js:499 .\static\js\trackable-map-page.js:34
+msgid "Failed:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:350
+msgid "not recognised"
+msgstr ""
+
+#: .\static\js\trackable-list.js:365
+msgid "None of the entered codes could be verified."
+msgstr ""
+
+#: .\static\js\trackable-list.js:401
+msgid "Held by"
+msgstr ""
+
+#: .\static\js\trackable-list.js:413
+msgid "GC page"
+msgstr ""
+
+#: .\static\js\trackable-list.js:422
+msgid "Log message"
+msgstr ""
+
+#: .\static\js\trackable-list.js:457
+msgid "Enter a log message for"
+msgstr ""
+
+#: .\static\js\trackable-list.js:464
+msgid "Nothing to submit — all codes failed verification."
+msgstr ""
+
+#: .\static\js\trackable-list.js:540
+msgid "Resolving locations…"
+msgstr ""
+
+#: .\static\js\trackable-list.js:547 .\static\js\trackable-map-page.js:26
+msgid "Resolved"
+msgstr ""
+
+#: .\static\js\trackable-list.js:547 .\static\js\trackable-map-page.js:26
+msgid "of"
+msgstr ""
+
+#: .\static\js\trackable-list.js:547
+msgid "missing location(s)."
+msgstr ""
+
+#: .\static\js\trackable-list.js:550 .\static\js\trackable-map-page.js:29
+msgid "Error:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:551 .\static\js\trackable-list.js:557
+msgid "Resolve locations failed:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:567
+msgid "Finding filtered trackables…"
+msgstr ""
+
+#: .\static\js\trackable-list.js:577
+msgid "Nothing matches the current filter."
+msgstr ""
+
+#: .\static\js\trackable-list.js:594
+msgid "Refresh filtered"
+msgstr ""
+
+#: .\static\js\trackable-list.js:599
+msgid "Refresh done:"
+msgstr ""
+
+#: .\static\js\trackable-list.js:599
+msgid "refreshed,"
+msgstr ""
+
+#: .\static\js\trackable-list.js:607
+msgid "Refresh failed:"
+msgstr ""
+
+#: .\static\js\trackable-map-page.js:14
+msgid "Resolving…"
+msgstr ""
+
+#: .\static\js\trackable-map.js:122
+msgid "In:"
+msgstr ""
+
+#: .\static\js\trackable-map.js:128
+msgid "Holder:"
+msgstr ""
+
+#: .\static\js\trackable-map.js:132
+#, javascript-format
+msgid "Travelled: %s km"
+msgstr ""
+
+#: .\static\js\trackable-map.js:134
+msgid "Open detail page &rarr;"
+msgstr ""

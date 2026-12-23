@@ -1,0 +1,70 @@
+{% load i18n %}
+{% for r in reports %}
+<section class="plugin-report mb-4" id="report-{{ forloop.counter }}">
+  {% if r.kind == "table" %}
+    <div class="d-flex align-items-center gap-2 mb-1">
+      {% if r.title %}<h6 class="mb-0 me-auto">{{ r.title }}</h6>{% else %}<span class="me-auto"></span>{% endif %}
+      <span class="text-muted small">{% blocktrans count n=r.rows|length %}{{ n }} row{% plural %}{{ n }} rows{% endblocktrans %}</span>
+      <button type="button" class="btn btn-sm btn-outline-secondary d-print-none" onclick="gcfPluginCopyTable('report-{{ forloop.counter }}')">{% trans "Copy" %}</button>
+      <button type="button" class="btn btn-sm btn-outline-secondary d-print-none" onclick="gcfPluginExport('report-{{ forloop.counter }}', 'csv')">CSV</button>
+      <button type="button" class="btn btn-sm btn-outline-secondary d-print-none" onclick="gcfPluginExport('report-{{ forloop.counter }}', 'json')">JSON</button>
+    </div>
+    {{ r.as_records|json_script:"" }}
+    <div class="table-responsive">
+      <table class="table table-sm table-striped table-hover small mb-0">
+        <thead><tr>{% for c in r.columns %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+        <tbody>
+          {% for row in r.rows %}
+          <tr>
+            {% for cell in row %}
+            <td>{% if forloop.counter0 == r.code_column and cell %}<a href="{% url 'geocaches:detail' cell %}">{{ cell }}</a>{% else %}{{ cell|default_if_none:"" }}{% endif %}</td>
+            {% endfor %}
+          </tr>
+          {% empty %}
+          <tr><td colspan="{{ r.columns|length|default:1 }}" class="text-muted">{% trans "No rows." %}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+  {% elif r.kind == "markdown" %}
+    <div class="d-flex align-items-center gap-2 mb-1">
+      {% if r.title %}<h6 class="mb-0 me-auto">{{ r.title }}</h6>{% else %}<span class="me-auto"></span>{% endif %}
+      <button type="button" class="btn btn-sm btn-outline-secondary d-print-none" onclick="gcfPluginCopySource('report-{{ forloop.counter }}')"
+              title="{% trans 'Copy the Markdown source, e.g. to paste into a log' %}">{% trans "Copy as Markdown" %}</button>
+    </div>
+    <textarea class="d-none plugin-md-source" aria-hidden="true">{{ r.source }}</textarea>
+    <div class="plugin-markdown border rounded p-2">{{ r.html|safe }}</div>
+
+  {% elif r.kind == "html" %}
+    {% if r.title %}<h6 class="mb-1">{{ r.title }}</h6>{% endif %}
+    <div class="plugin-html">{{ r.html|safe }}</div>
+
+  {% elif r.kind == "file" %}
+    <div class="card">
+      <div class="card-body py-2 d-flex align-items-center gap-2">
+        <span class="me-auto"><strong>{{ r.filename }}</strong> <span class="text-muted small">— {{ r.size|filesizeformat }}</span></span>
+        <a class="btn btn-sm btn-primary d-print-none" href="{{ r.url }}">{% trans "Download" %}</a>
+      </div>
+    </div>
+
+  {% elif r.kind == "filter" %}
+    <div class="card">
+      <div class="card-body py-2 d-flex flex-wrap align-items-center gap-2">
+        <span class="me-auto">
+          <strong>{{ r.label }}</strong>
+          {% if r.count is not None %}<span class="text-muted small">— {% blocktrans count n=r.count %}{{ n }} cache{% plural %}{{ n }} caches{% endblocktrans %}</span>{% endif %}
+        </span>
+        <a class="btn btn-sm btn-primary d-print-none" href="{{ r.list_url }}">{% trans "Show in list / map" %}</a>
+        <form method="post" action="{% url 'plugins:save_filter' %}" class="d-flex gap-1 d-print-none">
+          {% csrf_token %}
+          <input type="hidden" name="snapshot" value="{{ r.saved_name }}">
+          <input type="text" name="name" class="form-control form-control-sm" style="width:180px"
+                 placeholder="{% trans 'Save as filter…' %}" required maxlength="100">
+          <button type="submit" class="btn btn-sm btn-outline-success">{% trans "Save" %}</button>
+        </form>
+      </div>
+    </div>
+  {% endif %}
+</section>
+{% endfor %}

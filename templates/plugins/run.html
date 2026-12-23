@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% load i18n static %}
+{% block title %}{{ entry.display }} — GCForge{% endblock %}
+{% block content %}
+<div class="px-3 py-3" style="max-width:1100px">
+  <div class="d-flex align-items-baseline gap-2 mb-1">
+    <h5 class="mb-0">{{ entry.display }}</h5>
+    <span class="badge text-bg-light border small">{% if entry.origin == "bundled" %}{% trans "shipped plugin" %}{% else %}{% trans "your plugin" %}{% endif %}</span>
+    {% if back_url %}<a class="small ms-auto d-print-none" href="{{ back_url }}">{% trans "Back" %}</a>{% endif %}
+  </div>
+  {% if subject %}<div class="small mb-1"><strong>{{ subject }}</strong></div>{% endif %}
+  {% if entry.description %}<p class="text-muted small mb-3">{{ entry.description }}</p>{% endif %}
+
+  {% if messages %}
+  {% for message in messages %}
+  <div class="alert alert-{{ message.tags|default:'info' }} py-1 px-3 small d-print-none" role="alert">{{ message }}</div>
+  {% endfor %}
+  {% endif %}
+  {% for err in form_errors %}<div class="alert alert-danger py-1 px-3 small">{{ err }}</div>{% endfor %}
+
+  {% if not stored_result or show_form %}
+  <form method="post" class="row g-2 align-items-end mb-3 d-print-none"
+        action="{% if stored_result %}{% if entry.shape == 'tool' %}{% url 'plugins:tool' entry.name %}{% else %}{% url 'plugins:importer' entry.name %}{% endif %}{% elif query %}?{{ query }}{% endif %}"
+        {% if import_sources %}enctype="multipart/form-data"{% endif %}>
+    {% csrf_token %}
+    {% if import_sources %}
+    <div class="col-12">
+      {% if "file" in import_sources %}
+      <label class="form-label small mb-0" for="pp-source-file">{% trans "File" %}</label>
+      <input type="file" name="source_file" id="pp-source-file" class="form-control form-control-sm mb-2"{% if accept %} accept="{{ accept }}"{% endif %}>
+      {% endif %}
+      {% if "url" in import_sources %}
+      <label class="form-label small mb-0" for="pp-source-url">{% trans "URL" %}</label>
+      <input type="url" name="source_url" id="pp-source-url" class="form-control form-control-sm mb-2" placeholder="https://…">
+      {% endif %}
+      {% if "text" in import_sources %}
+      <label class="form-label small mb-0" for="pp-source-text">{% trans "Text" %}</label>
+      <textarea name="source_text" id="pp-source-text" class="form-control form-control-sm mb-2" rows="5"></textarea>
+      {% endif %}
+    </div>
+    {% endif %}
+    {% include "plugins/_param_fields.html" %}
+    <div class="col-auto">
+      <button type="submit" class="btn btn-sm btn-primary">
+        {% if entry.shape == "export_format" %}{% trans "Download" %}{% elif entry.shape == "importer" %}{% trans "Import" %}{% elif result or stored_result %}{% trans "Run again" %}{% else %}{% trans "Run" %}{% endif %}
+      </button>
+    </div>
+    {% if result %}
+    <div class="col-auto ms-auto">
+      <button type="button" class="btn btn-sm btn-outline-secondary" onclick="window.print()">{% trans "Print" %}</button>
+    </div>
+    {% endif %}
+  </form>
+  {% endif %}
+
+  {% if task_id %}
+  <div id="plugin-task" class="card mb-3 d-print-none" data-task-id="{{ task_id }}"
+       data-status-url="{% url 'geocaches:task_status_json' task_id %}" data-cancel-url="{% url 'plugins:cancel' task_id %}"
+       data-result-url="{% url 'plugins:result' entry.shape entry.name %}">
+    <div class="card-body py-2 small">
+      <div class="d-flex align-items-center gap-2 mb-1">
+        <span class="spinner-border spinner-border-sm text-primary" role="status" aria-hidden="true"></span>
+        <span class="plugin-task-text me-auto">{% trans "Running in the background…" %}</span>
+        <button type="button" class="btn btn-sm btn-outline-danger" onclick="gcfPluginCancelTask()">{% trans "Cancel" %}</button>
+      </div>
+      <div class="progress" style="height:6px"><div class="progress-bar plugin-task-bar" style="width:0%"></div></div>
+      <div class="text-muted mt-1">{% trans "You can leave this page; the result stays available from the plugin's page and the task dock." %}</div>
+    </div>
+  </div>
+  {% endif %}
+
+  {% if result %}
+    {% if stored_result and result.finished_at %}
+    <p class="text-muted small">{% blocktrans with when=result.finished_at|date:"SHORT_DATETIME_FORMAT" %}Result of the background run finished {{ when }}.{% endblocktrans %}</p>
+    {% endif %}
+    {% for level, text in result.messages %}
+    <div class="alert alert-{% if level == 'error' %}danger{% elif level == 'warning' %}warning{% else %}secondary{% endif %} py-1 px-3 small">{{ text }}</div>
+    {% endfor %}
+    {% if result.cancelled %}
+    <div class="alert alert-warning small py-2">{% trans "The run was cancelled; the output below may be incomplete." %}</div>
+    {% endif %}
+    {% if result.error %}
+    <div class="alert alert-danger small">
+      <strong>{% blocktrans with name=entry.display %}Plugin “{{ name }}” failed:{% endblocktrans %}</strong> {{ result.error }}
+      {% if show_traceback and result.traceback %}<details class="mt-2"><summary>{% trans "Traceback" %}</summary><pre class="small mb-0">{{ result.traceback }}</pre></details>{% endif %}
+    </div>
+    {% endif %}
+    {% if result.slow and not stored_result %}
+    <div class="alert alert-info small py-2 d-print-none">{% trans "This plugin ran for more than 30 seconds while the page waited. Its author can make it run in the background with async_run=True." %}</div>
+    {% endif %}
+    {% with reports=result.reports %}{% include "plugins/_reports.html" %}{% endwith %}
+    {% if not result.error and not result.reports and not result.cancelled %}
+    <p class="text-muted small">{% trans "The plugin finished without producing any output." %}</p>
+    {% endif %}
+    <p class="text-muted small d-print-none">{% blocktrans with ms=result.duration_ms|floatformat:0 %}Finished in {{ ms }} ms.{% endblocktrans %}</p>
+  {% endif %}
+</div>
+{% endblock %}
+{% block extra_js %}
+<script src="{% static 'js/plugin-report.js' %}"></script>
+{% endblock %}

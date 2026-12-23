@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Plugins" %} — GCForge{% endblock %}
+{% block content %}
+<div class="px-3 py-3" style="max-width:1100px">
+  <h5 class="mb-1">{% trans "Plugins" %}</h5>
+  <p class="text-muted small mb-3">
+    {% blocktrans %}Plugins are Python files loaded at startup. Shipped plugins come with GCForge; your own plugins live in the folder below. Restart GCForge after adding or changing a plugin.{% endblocktrans %}
+  </p>
+
+  {% if messages %}
+  {% for message in messages %}
+  <div class="alert alert-{{ message.tags|default:'info' }} py-1 px-3 small" role="alert">{{ message }}</div>
+  {% endfor %}
+  {% endif %}
+
+  {% if plugins_disabled_globally %}
+  <div class="alert alert-warning small py-2">{% trans "Plugins are switched off for this session (GCFORGE_DISABLE_PLUGINS=1)." %}</div>
+  {% endif %}
+
+  <div class="card mb-3">
+    <div class="card-body py-2 d-flex flex-wrap align-items-center gap-2 small">
+      <span class="text-muted">{% trans "Your plugin folder:" %}</span>
+      {% if user_dir %}
+      <code class="me-auto">{{ user_dir }}</code>
+      <form method="post" action="{% url 'plugins:open_folder' %}">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-sm btn-outline-secondary">{% trans "Open folder" %}</button>
+      </form>
+      {% else %}
+      <span class="me-auto">{% trans "not configured" %}</span>
+      {% endif %}
+      <a class="btn btn-sm btn-outline-secondary" href="{% url 'plugins:api' %}">{% trans "API reference" %}</a>
+    </div>
+  </div>
+
+  {% if errors %}
+  <div class="alert alert-danger small">
+    <strong>{% trans "Plugins that failed to load" %}</strong>
+    <ul class="mb-0 mt-1">
+      {% for err in errors %}
+      <li>
+        <code>{{ err.path }}</code> — {{ err.message }}
+        {% if err.missing_module %}<br><span class="text-muted">{% blocktrans with mod=err.missing_module %}The module “{{ mod }}” is not available. The GCForge release build only offers the Python standard library plus the libraries GCForge itself uses.{% endblocktrans %}</span>{% endif %}
+        {% if err.traceback %}<details><summary>{% trans "Traceback" %}</summary><pre class="small mb-0">{{ err.traceback }}</pre></details>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {% for group in groups %}
+  <h6 class="mt-3">{{ group.label }}</h6>
+  <table class="table table-sm small align-middle">
+    <thead>
+      <tr>
+        <th>{% trans "Plugin" %}</th>
+        <th>{% trans "Origin" %}</th>
+        <th>{% trans "Module" %}</th>
+        <th>{% trans "Last run" %}</th>
+        <th class="text-end">{% trans "Enabled" %}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for item in group.entries %}{% with e=item.entry %}
+      <tr{% if not item.enabled %} class="text-muted"{% endif %}>
+        <td>
+          {% if group.shape == "tool" and item.enabled %}<a href="{% url 'plugins:tool' e.name %}">{{ e.display }}</a>
+          {% elif group.shape == "importer" and item.enabled %}<a href="{% url 'plugins:importer' e.name %}">{{ e.display }}</a>
+          {% else %}{{ e.display }}{% endif %}
+          {% if e.async_run %}<span class="badge text-bg-light border fw-normal">{% trans "background" %}</span>{% endif %}
+          {% if e.description %}<div class="text-muted">{{ e.description }}</div>{% endif %}
+          {% if e.params %}<div class="text-muted">{% trans "Parameters:" %} {% for p in e.params %}<code>{{ p.name }}</code>{% if not forloop.last %}, {% endif %}{% endfor %}</div>{% endif %}
+          {% if e.last_error %}<div class="text-danger">{{ e.last_error }}</div>{% endif %}
+        </td>
+        <td>
+          {% if e.origin == "bundled" %}{% trans "shipped" %}{% else %}{% trans "yours" %}{% endif %}
+          {% if e.overrides %}<div class="text-muted">{% trans "replaces the shipped version" %}</div>{% endif %}
+        </td>
+        <td><code>{{ e.module }}</code></td>
+        <td>
+          {% if e.last_run %}{{ e.last_run|date:"SHORT_DATETIME_FORMAT" }}{% if e.last_duration_ms is not None %} · {{ e.last_duration_ms|floatformat:0 }} ms{% endif %}{% else %}—{% endif %}
+        </td>
+        <td class="text-end text-nowrap">
+          {% if item.copyable %}
+          <form method="post" action="{% url 'plugins:copy' e.shape e.name %}" class="d-inline"
+                title="{% trans 'Copy the source file into your plugin folder as a starting point; your copy then replaces the shipped one' %}">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-sm btn-outline-secondary">{% trans "Copy to my plugins" %}</button>
+          </form>
+          {% endif %}
+          <form method="post" action="{% url 'plugins:toggle' e.shape e.name %}" class="d-inline">
+            {% csrf_token %}
+            <input type="hidden" name="enabled" value="{% if item.enabled %}0{% else %}1{% endif %}">
+            <button type="submit" class="btn btn-sm {% if item.enabled %}btn-outline-secondary{% else %}btn-outline-success{% endif %}">
+              {% if item.enabled %}{% trans "Disable" %}{% else %}{% trans "Enable" %}{% endif %}
+            </button>
+          </form>
+        </td>
+      </tr>
+      {% endwith %}{% endfor %}
+    </tbody>
+  </table>
+  {% empty %}
+  <p class="text-muted small">{% trans "No plugins are installed." %}</p>
+  {% endfor %}
+
+  {% if overridden %}
+  <h6 class="mt-3">{% trans "Shipped plugins replaced by yours" %}</h6>
+  <ul class="small">
+    {% for e in overridden %}<li>{{ e.display }} <code>{{ e.module }}</code></li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if examples %}
+  <h6 class="mt-4">{% trans "Example plugins" %}</h6>
+  <p class="text-muted small mb-1">{% trans "Examples are not loaded. Copy one into your plugin folder to try it or to start your own plugin, then restart GCForge." %}</p>
+  <table class="table table-sm small align-middle">
+    <tbody>
+      {% for ex in examples %}
+      <tr>
+        <td><code>{{ ex.file }}</code></td>
+        <td>{{ ex.summary }}</td>
+        <td class="text-end">
+          {% if ex.installed %}<span class="text-muted">{% trans "in your folder" %}</span>{% else %}
+          <form method="post" action="{% url 'plugins:example_copy' ex.file %}">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-sm btn-outline-secondary">{% trans "Copy to my plugins" %}</button>
+          </form>
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+</div>
+{% endblock %}

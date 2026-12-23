@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Plugin API" %} — GCForge{% endblock %}
+{% block content %}
+<div class="px-3 py-3" style="max-width:1000px">
+  <div class="d-flex align-items-baseline gap-2 mb-1">
+    <h5 class="mb-0">{% trans "Plugin API reference" %}</h5>
+    <a class="small ms-auto" href="{% url 'plugins:admin' %}">{% trans "Manage plugins" %}</a>
+  </div>
+  <p class="text-muted small">{% trans "Generated from the running GCForge version. Plugins talk to GCForge only through these objects; the method descriptions are in English." %}</p>
+  <nav class="small mb-3">{% for s in sections %}<a href="#api-{{ forloop.counter }}" class="me-2">{{ s.title }}</a>{% endfor %}</nav>
+  {% for s in sections %}
+  <section id="api-{{ forloop.counter }}" class="mb-4">
+    <h6 class="border-bottom pb-1">{{ s.title }}</h6>
+    {% if s.doc %}<p class="small" style="white-space:pre-line">{{ s.doc }}</p>{% endif %}
+    {% if s.extra %}<p class="small text-muted">{{ s.extra }}</p>{% endif %}
+    {% if s.members %}
+    <dl class="small mb-0">
+      {% for m in s.members %}
+      <dt><code>{{ m.name }}{{ m.signature }}</code></dt>
+      <dd class="ms-3 mb-2" style="white-space:pre-line">{{ m.doc|default:"—" }}</dd>
+      {% endfor %}
+    </dl>
+    {% endif %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

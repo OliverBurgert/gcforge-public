@@ -1,0 +1,46 @@
+{% load i18n icon_tags %}
+{% comment %}
+"Not found on" card for the dashboard Home tab: common cache types with no find
+on the chosen calendar day (any year). ``?offset=0..3`` = today .. today+3.
+Reloaded via HTMX into #dash-day-gaps. A badge click opens the last list URL
+with its cache_type + found conditions swapped (type, not found); events are
+limited to ones taking place on the selected day (gcfOpenTypeInList).
+{% endcomment %}
+<div class="card mb-3" data-day="{{ selected_day|date:'Y-m-d' }}" data-event-types="{{ event_types|join:'|' }}">
+  <div class="card-body py-2">
+    <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap mb-2">
+      <h6 class="card-title mb-0">{% trans "Types not found on" %}</h6>
+      <select class="form-select form-select-sm py-0" style="width:auto" name="offset"
+              hx-get="{% url 'geocaches:dashboard_day_gaps' %}"
+              hx-trigger="change" hx-target="#dash-day-gaps" hx-swap="innerHTML"
+              aria-label="{% trans 'Day to check' %}">
+        {% for i, d in day_choices %}
+        <option value="{{ i }}" {% if i == offset %}selected{% endif %}>
+          {% if i == 0 %}{% trans "Today" %} ({{ d|date:"j M" }}){% elif i == 1 %}{% trans "Tomorrow" %} ({{ d|date:"j M" }}){% else %}{{ d|date:"D, j M" }}{% endif %}
+        </option>
+        {% endfor %}
+      </select>
+    </div>
+    {% if missing_types %}
+    <div class="d-flex flex-wrap gap-2">
+      {% for t in missing_types %}
+      <a href="#" class="badge text-bg-light border d-inline-flex align-items-center gap-1 fw-normal text-decoration-none"
+         data-types="{{ t.filter_types|join:'|' }}" onclick="return gcfOpenTypeInList(this)"
+         title="{% trans 'Show this type in the cache list, keeping your current filters' %}">
+        {% cache_type_icon t.value size="16" %} {{ t.label }}
+      </a>
+      {% endfor %}
+      {% if missing_types|length > 1 %}
+      <a href="#" class="badge text-bg-secondary d-inline-flex align-items-center fw-normal text-decoration-none"
+         data-types="{{ all_filter_types|join:'|' }}" onclick="return gcfOpenTypeInList(this)"
+         title="{% trans 'Show all of these types in the cache list, keeping your current filters' %}">
+        {% trans "Show all" %}
+      </a>
+      {% endif %}
+    </div>
+    <div class="text-muted small mt-2">{% trans "Click on a badge to show unfound caches of that type in the list/map view." %}</div>
+    {% else %}
+    <div class="text-muted small">{% trans "All common types already found on this day." %}</div>
+    {% endif %}
+  </div>
+</div>
